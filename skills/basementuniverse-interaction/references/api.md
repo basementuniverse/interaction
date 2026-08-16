@@ -2,6 +2,21 @@
 
 `@basementuniverse/interaction` exports a small set of runtime primitives and a broader type surface for behavior-driven interaction.
 
+## Browser usage
+
+For direct browser usage, load `build/index.js` with a `<script>` tag and use
+the namespaced global:
+
+```html
+<script src="build/index.js"></script>
+<script>
+	const instance = new BasementUniverseInteraction.InteractionSystem(/* ... */);
+</script>
+```
+
+The UMD build supports CommonJS `require()` and bundlers, but native ESM
+imports require a separate ESM build that this package does not currently ship.
+
 ## Main runtime exports
 
 - `InteractionSystem`

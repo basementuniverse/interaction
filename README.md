@@ -8,6 +8,15 @@ A component for handling common UI interactions in a canvas. This component aims
 npm install @basementuniverse/interaction
 ```
 
+For direct browser usage, include the UMD build with a script tag:
+
+```html
+<script src="build/index.js"></script>
+```
+
+The build exposes its exports through the `BasementUniverseInteraction` browser
+namespace. It does not add each export directly to `window`.
+
 ## How to use
 
 See `/demos` for some examples.
@@ -23,6 +32,20 @@ import {
   Behavior,
   createBehavior,
 } from '@basementuniverse/interaction';
+```
+
+When using the library directly from a browser script, prefix exports with
+`BasementUniverseInteraction`:
+
+```html
+<script src="build/index.js"></script>
+<script>
+  const system = new BasementUniverseInteraction.InteractionSystem();
+
+  const behavior = BasementUniverseInteraction.createBehavior(
+    BasementUniverseInteraction.BehaviorType.Hover
+  );
+</script>
 ```
 
 Create an interaction system:

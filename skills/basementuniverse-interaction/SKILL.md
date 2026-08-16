@@ -8,6 +8,12 @@ description: >
 
 Use this skill when working with `@basementuniverse/interaction`.
 
+The package publishes a UMD build. In bundlers such as webpack or Vite, use
+named imports from `@basementuniverse/interaction`. When loading the build with a
+browser `<script>` tag, use the `BasementUniverseInteraction` global namespace,
+for example `BasementUniverseInteraction.InteractionSystem`. The package does not
+publish a separate native ESM build.
+
 This library provides a stateful, rendering-agnostic interaction engine for canvas-style UIs and browser games. It centers on `InteractionSystem`, `InteractionState`, and composable behaviors created with `createBehavior(...)`.
 
 ## When to use
